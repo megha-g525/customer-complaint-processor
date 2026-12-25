@@ -5,11 +5,12 @@ The AI customer complaint and case processing system receives customer complaint
 
 ## Project Structure
 
+```
 customer-complaint-processor/
-├── data/                        # customer complaint documents
-├── myenv/                       # python virtual environment
+├── data/                        # Customer complaint documents
+├── myenv/                       # Python virtual environment
 ├── output/                      # Generated outputs
-│   ├── case_summaries/          # summary of each case (.md)
+│   ├── case_summaries/          # Summary of each case (.md)
 │   ├── customer_emails/         # Customer email drafts (.txt)
 │   ├── structured_data/         # Extracted JSON file per case
 │   └── final_report.csv         # Consolidated final report
@@ -19,10 +20,10 @@ customer-complaint-processor/
 │   ├── schemas.py               # Pydantic models
 │   └── workflow.py              # Async Gemini workflow with retry/fallback logic
 ├── .env                         # API key configuration
-├── main.py                      # Batch runner, logging,CSV export
-├── README.md                    # project documentation 
+├── main.py                      # Batch runner, logging, CSV export
+├── README.md                    # Project documentation 
 └── requirements.txt             # Python dependencies
-
+```
 
 ## Brief explanation of code
 
