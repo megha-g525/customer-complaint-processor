@@ -1,0 +1,12 @@
+{
+  "customer_name": "Manoj Kumar",
+  "email": "manoj.kumar22@gmail.com",
+  "phone_number": "9874627348",
+  "complaint_category": "Service Delivery",
+  "issue_description": "The customer ordered a study table and office chair with Prime 2-day delivery on 1st December. Delivery was expected by 3rd December, but the products have not been received after 5 days, and the customer is unable to connect with customer support.",
+  "resolution_provided": "None",
+  "complaint": "Yes",
+  "escalation_required": "Yes",
+  "supporting_document_available": "No",
+  "overall_case_status": "Open - Pending Action"
+}

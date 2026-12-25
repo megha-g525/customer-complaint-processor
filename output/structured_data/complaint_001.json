@@ -1,0 +1,12 @@
+{
+  "customer_name": "Anushka",
+  "email": "anushka21@gmail.com",
+  "phone_number": "+91 91204 51123",
+  "complaint_category": "Product Defect",
+  "issue_description": "Customer received a damaged Milton Thermosteel Flask with a big dent.",
+  "resolution_provided": "Initiated a free replacement order (REP-2026-773910) after asking for photos. Old unit pickup scheduled for 24-Dec-2026 and new product delivery by 27-Dec-2026.",
+  "complaint": "Yes",
+  "escalation_required": "No",
+  "supporting_document_available": "Yes",
+  "overall_case_status": "In Progress"
+}

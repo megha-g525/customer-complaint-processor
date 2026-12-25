@@ -1,0 +1,12 @@
+{
+  "customer_name": "Karthik Subramanian",
+  "email": "karthik.subbu89@gmail.com",
+  "phone_number": "+91 98451 22904",
+  "complaint_category": "Billing & Payments",
+  "issue_description": "Refund of Rs. 5596 not received after returning the product, despite the return status showing completed 10 days ago.",
+  "resolution_provided": "None",
+  "complaint": "Yes",
+  "escalation_required": "Yes",
+  "supporting_document_available": "Yes",
+  "overall_case_status": "Escalated"
+}

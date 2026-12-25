@@ -1,0 +1,29 @@
+Ticket Ref: INQ-30411
+Date: 17-Dec-2026
+Channel: Email
+
+Customer Name: Pranav Joshi
+Contact: pranav.joshi@gmail.com | +91 98231 55400
+
+Product / Service Involved:
+Sony WH-CH520 Wireless Headphones (Blue)
+Order ID: ORD-2026-718344
+
+Message / Description:
+Hi team, I just placed this order an hour ago and realized I accidentally selected my office address instead of my home address. Could you please update the shipping address before it gets dispatched? No issue with the app, I just clicked in a hurry.
+
+Issue Details:
+- Pre-dispatch address modification request (not a complaint or service failure).
+- Order status at time of request: "Confirmed — Packing Not Started."
+
+Resolution Provided:
+Updated the shipping address in the order management system to the customer's home address. Sent an updated order confirmation email. Delivery date remains unchanged (19-Dec-2026).
+
+Escalation Information:
+No escalation needed.
+
+Supporting Information:
+- Customer's verified address confirmation reply via registered email.
+
+Complaint: No
+Overall Case Status: Closed — Request Fulfilled

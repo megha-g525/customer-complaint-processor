@@ -1,0 +1,12 @@
+{
+  "customer_name": "Pranav Joshi",
+  "email": "pranav.joshi@gmail.com",
+  "phone_number": "+91 98231 55400",
+  "complaint_category": "General Inquiry / Other",
+  "issue_description": "Customer requested a pre-dispatch shipping address change from office address to home address for order ORD-2026-718344.",
+  "resolution_provided": "Updated the shipping address in the order management system to the customer's home address and sent an updated order confirmation email.",
+  "complaint": "No",
+  "escalation_required": "No",
+  "supporting_document_available": "Yes",
+  "overall_case_status": "Resolved"
+}
